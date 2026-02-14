@@ -1,3 +1,22 @@
 crustdown
 result
 .direnv
+
+# Claude Code agent artifacts
+.claude/
+**/CLAUDE.md
+!CLAUDE.md
+
+# Nix
+result-*
+.direnv/
+
+# Release artifacts
+*.tar.xz
+*.tar.gz
+*.xpi
+
+# OS (cross-platform safety)
+.DS_Store
+Thumbs.db
+
